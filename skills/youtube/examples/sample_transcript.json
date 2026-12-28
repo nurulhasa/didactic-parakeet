@@ -1,0 +1,18 @@
+{
+  "video_id": "demo-parakeet",
+  "url": "https://www.youtube.com/watch?v=demo-parakeet",
+  "language": "en",
+  "track": "manual",
+  "segments": [
+    { "start": 0.0, "end": 5.2, "text": "A grey parrot in a Kyoto lab says good morning to three different visitors, and each time the intonation comes out slightly different." },
+    { "start": 5.2, "end": 10.8, "text": "That is not mimicry in the dumb sense. The bird is matching a social context, and it is doing it on the first try." },
+    { "start": 10.8, "end": 17.4, "text": "The mistake most people make is treating vocal learning as one skill. It is not. It splits into at least three separate capacities." },
+    { "start": 17.4, "end": 24.9, "text": "First, auditory memory. The animal has to hold a sound pattern long enough to reproduce it. In African greys that buffer is roughly two seconds." },
+    { "start": 24.9, "end": 33.1, "text": "Second, motor mapping. The bird has to find which muscles produce the closest match, which is the same problem a human infant solves when babbling." },
+    { "start": 33.1, "end": 41.5, "text": "Third, and this is the part people skip, social reinforcement. Without a responsive partner the learning rate collapses." },
+    { "start": 41.5, "end": 48.0, "text": "In the 1980s, Pepperberg ran a two-year protocol with Alex and found the label accuracy held above eighty percent." },
+    { "start": 48.0, "end": 55.3, "text": "What that study actually showed is narrower and more interesting: a bird can bind an arbitrary label to an object category." },
+    { "start": 55.3, "end": 62.0, "text": "It did not show grammar. Nobody has demonstrated syntactic recursion in a parrot, and claims that they can are overreach." },
+    { "start": 62.0, "end": 68.4, "text": "So the next time someone tells you a parrot understands language, ask which of the three capacities they actually mean." }
+  ]
+}
