@@ -1,0 +1,17 @@
+{
+  "video_id": "demo-parakeet-b",
+  "url": "https://www.youtube.com/watch?v=demo-parakeet-b",
+  "language": "en",
+  "track": "auto",
+  "segments": [
+    { "start": 0.0, "end": 4.6, "text": "So everyone says parrots can talk, but the actual research is a lot more boring and a lot more interesting than that." },
+    { "start": 4.6, "end": 10.2, "text": "Let's start with the number you always hear: Alex scored around ninety two percent on label tests, and that number gets repeated everywhere." },
+    { "start": 10.2, "end": 16.8, "text": "Here's the problem. That figure comes from a single bird in a single lab, and it was never replicated at that level with a second subject." },
+    { "start": 16.8, "end": 23.9, "text": "Vocal learning is not one thing. I count four distinct capacities: auditory memory, motor mapping, social reinforcement, and contextual transfer." },
+    { "start": 23.9, "end": 30.4, "text": "Auditory memory in greys is about two seconds, which is enough for a short phrase and not enough for a paragraph." },
+    { "start": 30.4, "end": 37.7, "text": "The social part is what most demos skip. Put the bird in a room alone and the learning basically stops." },
+    { "start": 37.7, "end": 44.1, "text": "There is a 2019 meta analysis looking at forty one vocal learning studies across six species." },
+    { "start": 44.1, "end": 51.0, "text": "Its conclusion was that effect sizes shrink by roughly a third once you control for the Clever Hans effect." },
+    { "start": 51.0, "end": 57.2, "text": "So no, your parrot is not doing syntax. What it is doing is something we still do not fully have a model for." }
+  ]
+}

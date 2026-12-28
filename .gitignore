@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+
+# script output
+out/
+downloads/
+*.mp4
+*.webm
+*.mkv
+*.m4a
+*.mp3
+*.opus
+*.wav
+*.flac
+*.vtt
+*.srt
+
+# local skill symlinks created by .claude/skills/install.sh
+.claude/skills/youtube
