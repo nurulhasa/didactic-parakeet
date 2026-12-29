@@ -37,24 +37,17 @@ Without an API key the skill still works; it routes through `yt-dlp` and says so
 python3 skills/youtube/scripts/resolve.py "https://youtu.be/dQw4w9WgXcQ"
 python3 skills/youtube/scripts/video_meta.py dQw4w9WgXcQ
 python3 skills/youtube/scripts/transcript.py dQw4w9WgXcQ -o notes.txt
-python3 skills/youtube/scripts/summarize_factcheck.py dQw4w9WgXcQ --json
 python3 skills/youtube/scripts/search.py "vocal learning parrots" --order date
 python3 skills/youtube/scripts/compare.py <ID1> <ID2> --topic "parrot cognition"
 ```
 
 Every script supports `--help` and `--json`.
 
-`summarize_factcheck.py` creates an extractive summary and a claim register. It
-marks claims `Unverified` until an agent checks independent sources; see
-`AGENT_PROMPT.md` and `workflows/approval_based.md` for the safety and approval
-workflow.
-
 Offline smoke test (no network, no API key):
 
 ```bash
 python3 skills/youtube/scripts/selftest.py
 python3 skills/youtube/scripts/transcript.py --demo
-python3 skills/youtube/scripts/summarize_factcheck.py --demo
 python3 skills/youtube/scripts/compare.py --demo --topic "parrot vocal learning"
 ```
 
@@ -63,8 +56,6 @@ python3 skills/youtube/scripts/compare.py --demo --topic "parrot vocal learning"
 ```
 skills/youtube/
   SKILL.md          playbook, workflow, failure handling
-  AGENT_PROMPT.md   system prompt, safety rules, and JSON output contract
-  workflows/        approval-based n8n/Make architecture
   scripts/          ytlib.py + one script per operation
   examples/         sample transcripts for offline testing
 .claude/skills/     installer

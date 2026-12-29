@@ -96,14 +96,6 @@ def main() -> int:
           "| 80 | percent | A |" in out and "| 92 | percent | B |" in out)
     check("limits section", "Limits of this comparison" in out)
 
-    print("\nSummary and claim register")
-    payload = json.loads(run(["summarize_factcheck.py", "--demo", "--json"]))
-    check("extractive summary", len(payload["summary"]["key_points"]) == 5)
-    check("claim register", len(payload["claims"]) >= 3)
-    check("unverified by default",
-          all(claim["verdict"] == "Unverified" for claim in payload["claims"]))
-    check("approval required", payload["approval_required"] is True)
-
     print("\nClip time parsing")
     import clip  # noqa: PLC0415
     check("seconds", clip.parse_time("75") == 75.0)

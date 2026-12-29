@@ -26,7 +26,6 @@ A YouTube video is a document. Treat it that way: find it, read it, verify it, t
 - Re-uploading copyrighted video/audio as your own.
 - Circumventing access controls on paid or private content.
 - Automated commenting, liking, subscribing, or bulk channel operations.
-- Autonomous publishing, financial actions, self-replication, or uncontrolled agent clones.
 
 ## Operating rules
 
@@ -37,7 +36,6 @@ A YouTube video is a document. Treat it that way: find it, read it, verify it, t
 5. **Separate observation from inference.** What was said, then what you think it means. Never merge the two into one paragraph.
 6. **Do not over-download.** Metadata and captions come first. Download media only when the user asked for a file or a clip, and prefer the smallest format that satisfies the request.
 7. **Rights check before reuse.** A summary with timestamps is fine. Republishing the transcript verbatim, or redistributing audio/video, is not. Say the difference out loud when it matters.
-8. **Approval before side effects.** Draft research is allowed, but publishing, public export, media download, financial actions, or other external effects require explicit user approval. Never self-replicate or autonomously monetize.
 
 ## Workflow
 
@@ -119,32 +117,17 @@ All scripts live in `skills/youtube/scripts/` and take `--help`.
 | `download.py` | Audio or video download with format selection. |
 | `clip.py` | Time-range clip from a downloaded file (needs ffmpeg). |
 | `compare.py` | Side-by-side table of several videos on the same topic. |
-| `summarize_factcheck.py` | Extractive timestamped summary plus an Unverified claim register. |
 | `selftest.py` | Offline checks for parsing, rendering, and number extraction. |
 
 Every script that touches the network accepts `--json` for machine-readable output and `--help` for options.
 
-## Agent prompt and approval workflow
-
-- `AGENT_PROMPT.md` is a ready-to-use system prompt with rules, safety boundaries,
-  evidence labels, and the JSON output contract.
-- `workflows/approval_based.md` describes the n8n/Make draft-review and release-
-  approval workflow.
-- `summarize_factcheck.py` is an offline-testable starting point. It extracts
-  timestamped summary points and claims, but it does **not** independently verify
-  them. An agent with web-search access must supply sources before changing a
-  claim from `Unverified`.
-
 ## Quick recipes
 
-**Summarize a video and register claims**
+**Summarize a video**
 ```bash
-python skills/youtube/scripts/summarize_factcheck.py <ID> --json
-# Or test without network:
-python skills/youtube/scripts/summarize_factcheck.py --demo
+python skills/youtube/scripts/transcript.py <ID> -o /tmp/t.json
 ```
-The script produces an extractive summary and an Unverified claim register. Use
-independent sources and the approval workflow before treating claims as verified.
+Read `/tmp/t.json`, then write: one-line thesis, 3-5 timestamped key points, one open question or weak spot.
 
 **Fact-check a claim**
 ```bash
@@ -170,7 +153,7 @@ python skills/youtube/scripts/compare.py <ID1> <ID2> <ID3> --topic "topic"
 ```bash
 python skills/youtube/scripts/selftest.py
 ```
-Runs offline checks, with no network and no key. Run it after any edit to the scripts.
+Thirty checks, no network, no key. Run it after any edit to the scripts.
 
 ## Failure handling
 
